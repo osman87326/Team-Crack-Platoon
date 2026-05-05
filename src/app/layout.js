@@ -5,8 +5,8 @@ import SmoothScroll from "../components/SmoothScroll";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "TCP | Modern Creative Agency",
-  description: "TCP is a leading creative agency specializing in web design, development, and digital strategy.",
+  title: "Team Crack Platoon | Rajshahi's 1st Formula Student Team",
+  description: "Team Crack Platoon is Rajshahi's first and pioneering Formula Student team, established to push the boundaries of automotive engineering and innovation. We design, build, and race high-performance electric vehicles.",
 };
 
 export default function RootLayout({ children }) {

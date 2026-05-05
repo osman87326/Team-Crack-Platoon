@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Team Crack Platoon - Official Website
 
-## Getting Started
+<div align="center">
+  <img src="public/bg.jpeg" alt="Team Crack Platoon Electric Vehicle" width="600" />
+</div>
 
-First, run the development server:
+<br />
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<div align="center">
+  <strong>🌍 <a href="https://team-crack-platoon.vercel.app/">View Live Website</a></strong>
+</div>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+<br />
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Welcome to the official web platform for **Team Crack Platoon**, Rajshahi's pioneering Formula Student team. This repository houses the frontend source code for our team's digital presence, showcasing our vehicles, achievements, team members, and sponsorship opportunities.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏁 About Us
+Team Crack Platoon is a group of passionate engineering students from Rajshahi University of Engineering and Technology (RUET). We design, build, and race high-performance electric vehicles, competing in prestigious international Formula Student competitions worldwide. 
 
-## Learn More
+**Our Stats:**
+- **10+** International Competitions
+- **1st** Formula student team in the region
+- **5** Vehicles Built
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is a modern, high-performance web application built with industry-standard technologies:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Library**: [React](https://reactjs.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
 
-## Deploy on Vercel
+## 📂 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The site follows a modular, multi-page architecture:
+- `/` - **Home**: Hero section, core values, recent updates (e.g., FSAE Japan 2027), and calls to action.
+- `/about` - **About Us**: Our history, mission, vision, and contact form.
+- `/achievements` - **Achievements**: Competition statistics, timeline, and highlights.
+- `/team` - **Our Team**: Sub-team divisions, member rosters, and recruitment information.
+- `/sponsors` - **Sponsors**: Current partners, sponsorship tiers, and partnership benefits.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 💻 Getting Started
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine (v18.x or later is recommended).
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd Website
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+4. **View the site:**
+   Open [http://localhost:3000](http://localhost:3000) in your browser to see the application running.
+
+## 🛠 Features & Capabilities
+
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewing.
+- **Dynamic Routing**: Utilizes Next.js `<Link>` and `usePathname` for seamless, fast client-side navigation.
+- **Smooth Animations**: Integrated Framer Motion for elegant scroll-triggered entrance animations and hover effects.
+- **Brand Consistency**: Strict adherence to the Team Crack Platoon visual identity (Signature Green `#00A859`, Red `#E32227`, and custom typography).
+
+## 📬 Contact
+For technical inquiries or website contributions, please reach out to the development team. 
+For general team inquiries, email us at: [teamcrackplatoon.ruet@gmail.com](mailto:teamcrackplatoon.ruet@gmail.com).
+
+---
+*© 2026 Team Crack Platoon. All rights reserved.*
