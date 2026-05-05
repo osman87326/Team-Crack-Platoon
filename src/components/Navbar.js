@@ -1,28 +1,18 @@
 "use client";
 import { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { navLinks } from "../data/data";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState("");
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
-      
-      const sections = navLinks.map(link => link.href.substring(1));
-      for (const section of sections) {
-        const el = document.getElementById(section);
-        if (el) {
-          const rect = el.getBoundingClientRect();
-          if (rect.top <= 100 && rect.bottom >= 100) {
-            setActiveSection(`#${section}`);
-            break;
-          }
-        }
-      }
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -35,29 +25,33 @@ export default function Navbar() {
       }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center">
-        <a href="#home" className="flex flex-col">
-          <span className="text-2xl font-black italic text-white uppercase tracking-tight">
+        <Link href="/" className="flex flex-col w-max">
+          <span className="text-3xl font-black italic text-white tracking-tight lowercase" style={{ fontFamily: "Impact, 'Arial Black', sans-serif", transform: "skewX(-10deg)" }}>
             crack platoon
           </span>
-          <div className="flex h-1.5 mt-0.5">
-            <div className="bg-green-600 w-1/2"></div>
-            <div className="bg-red-600 w-1/2"></div>
+          <div className="flex h-[6px] mt-1 w-full relative">
+            <div className="bg-[#00A859] w-[45%]"></div>
+            <div className="bg-transparent w-[5%]"></div>
+            <div className="bg-[#E32227] w-[50%]"></div>
           </div>
-        </a>
+        </Link>
 
         {/* Desktop Menu */}
         <div className="hidden md:flex space-x-10">
-          {navLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className={`text-sm font-bold transition-colors ${
-                activeSection === link.href ? "text-green-500" : "text-white hover:text-green-500"
-              }`}
-            >
-              {link.name}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const isActive = pathname === link.href;
+            return (
+              <Link
+                key={link.name}
+                href={link.href}
+                className={`text-sm font-bold transition-colors ${
+                  isActive ? "text-[#00A859]" : "text-white hover:text-[#00A859]"
+                }`}
+              >
+                {link.name}
+              </Link>
+            );
+          })}
         </div>
 
         {/* Mobile Toggle */}
@@ -101,14 +95,14 @@ export default function Navbar() {
           >
             <div className="flex flex-col space-y-4">
               {navLinks.map((link) => (
-                <a
+                <Link
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
                   className="text-lg font-medium text-gray-700 hover:text-blue-600"
                 >
                   {link.name}
-                </a>
+                </Link>
               ))}
             </div>
           </motion.div>

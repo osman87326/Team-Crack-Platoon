@@ -65,7 +65,13 @@ export default function Contact() {
             transition={{ duration: 0.8 }}
             className="bg-white p-10 rounded-[2rem] shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100"
           >
-            <form className="space-y-6">
+            <form 
+              className="space-y-6"
+              onSubmit={(e) => {
+                e.preventDefault();
+                window.location.href = "mailto:teamcrackplatoon.ruet@gmail.com";
+              }}
+            >
               <div className="space-y-2">
                 <label className="text-xs font-bold text-gray-400 uppercase tracking-widest ml-1">Name</label>
                 <input type="text" className="w-full bg-[#FAFAFA] border border-gray-200 rounded-xl px-5 py-4 focus:outline-none focus:border-[#00A859] transition-colors font-medium text-gray-900" placeholder="Your name" />
@@ -82,7 +88,7 @@ export default function Contact() {
                 <label className="text-xs font-bold text-gray-400 uppercase tracking-widest ml-1">Message</label>
                 <textarea rows={4} className="w-full bg-[#FAFAFA] border border-gray-200 rounded-xl px-5 py-4 focus:outline-none focus:border-[#00A859] transition-colors font-medium text-gray-900" placeholder="Your message..." />
               </div>
-              <button className="w-full bg-[#00A859] hover:bg-[#008f4c] text-white font-bold py-4 rounded-xl shadow-lg shadow-green-600/20 transition-all flex items-center justify-center space-x-2">
+              <button type="submit" className="w-full bg-[#00A859] hover:bg-[#008f4c] text-white font-bold py-4 rounded-xl shadow-lg shadow-[#00A859]/20 transition-all flex items-center justify-center space-x-2">
                 <span>Send Message</span>
                 <svg className="w-5 h-5 transform rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
